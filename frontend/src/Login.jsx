@@ -17,7 +17,7 @@ export default function Login({ onLogin }) {
       const endpoint = isRegister ? "register" : "login";
 
       const response = await fetch(
-        `http://localhost:8081/api/users/${endpoint}`,
+        `https://bug-busters-backend-xg35.onrender.com/api/users/${endpoint}`,
         {
           method: "POST",
           headers: {
